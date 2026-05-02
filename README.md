@@ -19,13 +19,6 @@ A Chrome extension to reduce screen white point and control display settings for
 | **Presets** | One-click Day / Night / Reading profiles |
 | **All Tabs** | Settings apply instantly across all open tabs |
 | **Persistent** | Settings saved via `chrome.storage.sync` — survive restarts and sync across devices |
-
----
-
-## Screenshots
-
-> Popup UI styled after iPhone's Control Center with frosted glass aesthetic.
-
 ---
 
 ## Installation
