@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <span class="title">White Point</span>
+      <label class="ios-toggle">
+        <input type="checkbox" id="enabled" checked>
+        <span class="track"></span>
+      </label>
+    </div>
+
+    <div id="status-bar" class="status-bar" style="display:none">
+      <span>Open a webpage to activate</span>
+    </div>
+
+    <div class="controls" id="controls">
+
+      <!-- Two-column: Reduce White Point | Blue Light -->
+      <div class="card-row">
+        <div class="card card-half">
+          <div class="row-label">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/>
+              <line x1="12" y1="2"    x2="12" y2="5"/>
+              <line x1="12" y1="19"   x2="12" y2="22"/>
+              <line x1="2"  y1="12"   x2="5"  y2="12"/>
+              <line x1="19" y1="12"   x2="22" y2="12"/>
+              <line x1="4.93" y1="4.93"   x2="6.76" y2="6.76"/>
+              <line x1="17.24" y1="17.24" x2="19.07" y2="19.07"/>
+              <line x1="4.93" y1="19.07"  x2="6.76" y2="17.24"/>
+              <line x1="17.24" y1="6.76"  x2="19.07" y2="4.93"/>
+            </svg>
+            <span class="lbl">White Point</span>
+            <span class="val" id="dim-val">0%</span>
+          </div>
+          <input type="range" id="dimmer" min="0" max="0.8" step="0.01" value="0">
+        </div>
+
+        <div class="card card-half">
+          <div class="row-label">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646z"/>
+            </svg>
+            <span class="lbl">Blue Light</span>
+            <span class="val" id="bl-val">0%</span>
+          </div>
+          <input type="range" id="blue-light" min="0" max="0.4" step="0.01" value="0">
+        </div>
+      </div>
+
+      <!-- Contrast -->
+      <div class="card">
+        <div class="row-label">
+          <svg class="icon-svg" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>
+          </svg>
+          <span class="lbl">Contrast</span>
+          <span class="val" id="ct-val">50%</span>
+        </div>
+        <input type="range" id="contrast" min="0.5" max="1.5" step="0.05" value="1.0">
+      </div>
+
+      <!-- Grayscale toggle -->
+      <div class="card toggle-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="4" y1="6"  x2="20" y2="6"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="18" x2="20" y2="18"/>
+          <circle cx="8"  cy="6"  r="2.2" fill="currentColor" stroke="none"/>
+          <circle cx="14" cy="12" r="2.2" fill="currentColor" stroke="none"/>
+          <circle cx="10" cy="18" r="2.2" fill="currentColor" stroke="none"/>
+        </svg>
+        <span class="lbl">Grayscale</span>
+        <label class="ios-toggle small">
+          <input type="checkbox" id="grayscale">
+          <span class="track"></span>
+        </label>
+      </div>
+
+      <!-- Presets -->
+      <div class="presets">
+        <button class="preset-btn" data-preset="day">Day</button>
+        <button class="preset-btn" data-preset="night">Night</button>
+        <button class="preset-btn" data-preset="reading">Reading</button>
+        <button class="preset-btn" data-preset="reset">Reset</button>
+      </div>
+
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
