@@ -24,7 +24,7 @@
       styleEl.id = '__rwp_style';
       (document.head || document.documentElement).appendChild(styleEl);
     }
-    styleEl.textContent = filterStr ? `body { filter: ${filterStr} !important; }` : '';
+    styleEl.textContent = filterStr ? `html { filter: ${filterStr} !important; }` : '';
   }
 
   function buildFilter() {
